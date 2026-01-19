@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="valid-form">
+    <div class="logo">
+        <img src="image.png" alt="Placeholder Image">
+        <h3>codeva internship application form</h3>
+    </div>
+
+    <h2>2026 Jan-Feb remote internship</h2>
+    
+    <p>please fill in the correct required details in the spaces</p>
+    
+   <form id="applicationForm">
+<h3><u>PERSONAL INFORMATION</u></h3>
+
+    FIRST NAME:<input type="text" name="firstname"/>
+    <br><br>
+    SURNAME:<input type="text" name="surname"/><br>
+    <br>
+    LAST NAME:<input type="text" name="lastname"/><br>
+    <br>
+    EMAIL:<input type="email" name="email"/>
+    <br><br>
+    GENDER:<br><input type="radio" name="sex" value="Male"/> Male<br>
+    <input type="radio" name="sex" value="Female"/> Female<br>
+    <input type="radio" name="sex" value="Other"/> Other<br>
+    <br><br>
+    PHONE NUMBER:<input type="tel" name="phonenumber"/><br>
+    <br>
+    NATIONAL ID:<input type="file" name="document"/><br>
+
+    <br><br>
+    PASSPORT PHOTO:<input type="file" name="passport_photo" accept="image/*"/><br>
+<br><br>
+    DATE OF BIRTH:<input type="date" name="dateofbirth"/>
+    <br><br>
+    MARITALSTATUS:<br><input type="radio" name="maritalstatus" value="single"/> Single</br>
+    <input type="radio" name="maritalstatus" value="married"/> Married
+    <br><br>
+    RELIGION:
+<select name="religion">
+  <option value="">--Select--</option>
+  <option value="christian">Christian</option>
+  <option value="pagan">Pagan</option>
+  <option value="muslim">Muslim</option>
+  <option value="other">Other</option>
+</select>
+   <u><h3>EDUCATION BACKGROUND</u></h3>
+   institution name:<br><input type="text" name="institution_name"/><br><br>
+    COURSE OF STUDY:<br><input type="text" name="course_of_study"/><br><br>
+    REG NO:<br><input type="number" name="reg_no"/>
+    <br><br>
+    year of graduation:<br><input type="number" name="year_of_graduation"/>
+<br><br>
+    year of study:<br><input type="number" name="year_of_graduation"/>
+    <br><br>
+STATUS:<br><input type="checkbox" name="level" value="graduant"/>graduant
+
+<input type="checkbox" name="level" value="undergraduant"/>undergraduant
+<input type="checkbox" name="level" value="postgraduant"/>postgraduant
+    <br><br>
+
+LEVEL:<br><input type="checkbox" name="level" value="certificate"/>certificate
+<input type="checkbox" name="level" value="diploma"/>diploma
+<input type="checkbox" name="level" value="degree"/>degree
+<input type="checkbox" name="level" value="masters"/>master's
+<input type="checkbox" name="level" value="PHD"/>PHD
+    <br><br>
+
+    ADDRESS:<input type="text" name="address"/>
+    <br>
+    <br>
+    CITY:<input type="text" name="city"/>
+    <br>
+    <br>
+    COUNTRY:<input type="text" name="country"/>
+    <br>
+    <br>
+    <h3><u>SKILLS</u></h3>
+   do you have programming skills?:<br>
+   <select name="programming_skills">
+  <option value="">--Select--</option>
+  <option value="yes">yes</option>
+    <option value="no">no</option>
+</select>
+<br>
+if yes, please specify:<br>
+<textarea name="programming_skills_specify" rows="4" cols="50"></textarea>
+<br><br>
+Or you can chose from the options below:<br>
+<select name="programming_skills_list">
+  <option value="">--Select--</option>
+    <option value="fullstack">fullstack</option>
+  <option value="frontend">frontend</option>
+    <option value="backend">backend</option>
+
+    <option value="cyber security">cyber security</option>
+    <option value="data analysis">data analysis</option>
+    <option value="mobile development">mobile development</option>
+
+
+</select>
+
+<h3><u>UPLOAD DOCUMENTS</u></h3>
+    CURRICULUM VITAE:<input type="file" name="cv"/><br><br>
+    COVER LETTER:<input type="file" name="cover_letter"/><br><br>
+    CERTIFICATES:<input type="file" name="certificates"/><br><br>
+
+
+   <form id="applicationForm">
+    <!-- all your input fields here -->
+    <button type="submit">Submit</button>
+</form>
+
+</form>
+<div id="footer">
+<h4>©codevatechlimited2026. All Rights Reserved.</h4>
+</form>
+</div>
+</div>
+<script src="main2.js"></script>
+</body>
+</html>

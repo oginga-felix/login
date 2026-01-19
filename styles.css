@@ -1,0 +1,78 @@
+.login-form{
+    background-color: rgb(36, 206, 149);
+    color: rgb(1, 36, 190);
+    width: 350px;
+    height: 530px;
+    border: 2px solid #000;
+    
+    border-radius: 25px;
+   
+}
+body {
+    display: flex;          /* Enable flexbox */
+    justify-content: center;/* Horizontal centering */
+    align-items: center; 
+    height: 600px;           /* Make body take full page height */
+    margin: 0; 
+    display: flex;
+    background-color: lime;
+}
+.login-box{
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+
+
+
+
+
+h3{
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+/* Define the keyframes animation */
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Apply the animation to the element */
+.login-box {
+    animation: slideIn 8.5s ease-out infinite;
+}
+
+form {
+    margin-left: 100px;
+}
+
+h2{
+    text-decoration: underline;
+    margin-left: 140px;
+}
+
+button{
+
+
+    background-color: darkred;
+    color: white;
+    font-weight: bold;
+    width: 120px;
+    height: 30px;
+    border-radius: 5px;
+    margin-left: 20px;
+    
+}
+img{
+    
+    width: 100px;
+    height: 100px;
+    padding-left: 130px;
+}
